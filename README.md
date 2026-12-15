@@ -7,6 +7,7 @@ The main goal is to create Rock Paper Scissors game. Things expected to be learn
 - Write basic various logics for playing Rock Paper Scissors game.
 
 Additional things I learned:
+- Defining function inside another function
 
 
 This is the first iteration of the project (Project: Rock Paper Scissors lesson).
