@@ -97,3 +97,4 @@ function generateMessage(outcome, humanChoice, computerChoice) {
     }
 }
 
+playGame();
